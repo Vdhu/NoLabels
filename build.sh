@@ -65,7 +65,6 @@ import de.robv.android.xposed.callbacks.XC_LoadPackage;
 
 public class Hook implements IXposedHookLoadPackage {
   public void handleLoadPackage(XC_LoadPackage.LoadPackageParam p) {
-    if (!"com.android.launcher3".equals(p.packageName)) return;
     XposedBridge.log("NoLabels: loaded");
     XposedBridge.hookAllMethods(TextView.class, "setText", new XC_MethodHook() {
       @Override
@@ -93,7 +92,7 @@ echo "nolabels.Hook" > assets/xposed_init
 
 cat > AndroidManifest.xml <<'X'
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="com.nolabels" android:versionCode="1" android:versionName="1.0">
+    package="com.nolabels" android:versionCode="2" android:versionName="1.1">
   <application android:label="NoLabels">
     <meta-data android:name="xposedmodule" android:value="true"/>
     <meta-data android:name="xposeddescription" android:value="Hide icon labels"/>

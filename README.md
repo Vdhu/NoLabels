@@ -20,4 +20,4 @@ Tested on: Android 17, Project Infinity X, Poco X3 Pro, Vector.
 3. Select your launcher (com.android.launcher3).
 4. Reboot.
 
-Root required. Pixel Launcher and other launchers are not supported.
+Root required. Other Launcher3-based launchers (incl. Pixel Launcher) may work, untested.
