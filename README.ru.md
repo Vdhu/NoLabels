@@ -24,3 +24,4 @@
 
 ## Контакты
 Проблемы и вопросы: [создать issue](../../issues)
+Telegram: [@rooxo](https://t.me/rooxo)

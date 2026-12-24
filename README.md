@@ -24,3 +24,4 @@ Root required. May work with other launchers in theory; tested only on Project I
 
 ## Contact
 Problems or questions: [open an issue](../../issues)
+Telegram: [@rooxo](https://t.me/rooxo)
