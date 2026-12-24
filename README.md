@@ -1,21 +1,23 @@
-# NoLabels
+**English** | [Русский](README.ru.md)
 
-LSPosed/Vector-модуль: убирает подписи значков в лаунчере
-(рабочий стол, папки, список приложений).
+# NoLabels: hide icon labels on Android
 
-Проверено: Android 17, Project Infinity X, Poco X3 Pro, Vector.
-Поддерживается только Launcher3 (com.android.launcher3).
+Hides app names on the home screen, in folders and
+in the app drawer. LSPosed / Vector / Xposed module
+for Launcher3.
 
-## Нужно
-- root и LSPosed или Vector
-- Termux для сборки
+Tested on: Android 17, Project Infinity X, Poco X3 Pro, Vector.
 
-## Сборка
+## Download
+[Latest APK](../../releases/latest)
+
+## Or build it yourself (Termux)
     bash build.sh
-APK появится в Download/NoLabels.apk
 
-## Установка
-1. Установить APK.
-2. Включить модуль в LSPosed/Vector.
-3. В области действия отметить свой лаунчер.
-4. Перезагрузить телефон.
+## Install
+1. Install the APK.
+2. Enable the module in LSPosed/Vector.
+3. Select your launcher (com.android.launcher3).
+4. Reboot.
+
+Root required. Pixel Launcher and other launchers are not supported.
