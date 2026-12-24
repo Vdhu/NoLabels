@@ -3,7 +3,7 @@
 LSPosed/Vector-модуль: убирает подписи значков в лаунчере
 (рабочий стол, папки, список приложений).
 
-Проверено: Android 17, Project Infinity X, Poco X3 Pro.
+Проверено: Android 17, Project Infinity X, Poco X3 Pro, Vector.
 Поддерживается только Launcher3 (com.android.launcher3).
 
 ## Нужно
